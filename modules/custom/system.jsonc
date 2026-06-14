@@ -1,0 +1,9 @@
+{
+	"custom/system": {
+                "tooltip": false,
+		"interval": 3600,
+		"format": "",
+		"tooltip": false,
+	}
+
+}

@@ -1,0 +1,25 @@
+#workspaces {
+  margin: 0;
+  padding: 0;
+}
+
+#workspaces button {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  text-shadow: none;
+  padding: 0 5px;
+  margin: 0 0px;
+  min-width: 0;
+  color: #d9d9d9;
+  font-size: 14px;
+}
+
+#workspaces button.focused {
+  color: @base;
+  background: @active;
+}
+
+#workspaces button.urgent {
+  color: @urgent;
+}

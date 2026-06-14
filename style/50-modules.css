@@ -1,0 +1,55 @@
+#pulseaudio,
+#network,
+#battery,
+#bluetooth {
+  color: @base;
+  font-size: 1em;
+}
+
+#pulseaudio.muted {
+  color: @urgent;
+}
+
+#network.disconnected {
+  color: @urgent;
+}
+
+#battery {
+  color: @bat_good;
+  font-size: 1em;
+}
+
+#battery.charging.warning,
+#battery.plugged.warning {
+  color: @bat_good;
+}
+
+#battery.warning {
+  color: @bat_norm;
+}
+
+#clock {
+  margin-left: 5px;
+  background-color: transparent;
+  font-size: 1em;
+  color: @text;
+}
+
+#bluetooth {
+  color: @base;
+}
+
+#bluetooth.connected {
+  color: @active;
+}
+
+#bluetooth.disabled {
+  color: @base;
+}
+
+#idle_inhibitor {
+  padding-left: 8px;
+  padding-top: 3px;
+  color: rgba(255, 255, 255, 0.55);
+  font-size: 1em;
+}

@@ -1,0 +1,19 @@
+{
+	"pulseaudio": {
+		"format": "{icon}",
+		"format-muted": "󰖁",
+		"format-source": "{volume}% ",
+		"format-source-muted": "MUTE",
+		"format-icons": {
+			"headset": "󰋋",
+			"headphone": "󰋋",
+			"default": [
+				"󰕿",
+				"󰖀",
+				"󰕾"
+			]
+		},
+		"on-click": "alacritty --class launcher -e wiremix",
+		"tooltip-format": "<b>Output Device</b>: {desc}"
+	}
+}
